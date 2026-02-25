@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f7fafc;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.footer {
+  background: #1a3c5e;
+  color: rgba(255, 255, 255, 0.75);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer-note {
+  margin-top: 0.3rem !important;
+  font-size: 0.78rem;
+  opacity: 0.6;
+}
